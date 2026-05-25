@@ -1,0 +1,148 @@
+/* Paleta de colores sobria, profesional y con alto contraste */
+:root {
+  --bg-main: #0b0f17;
+  --bg-sidebar: #111827;
+  --bg-card: #1f2937;
+  --bg-tag: #111827;
+  --text-white: #ffffff;
+  --text-readable: #e5e7eb; /* Gris claro de alta legibilidad para textos */
+  --text-muted-custom: #9ca3af; /* Gris medio para datos secundarios */
+  --accent: #38bdf8; /* Azul cyan limpio para destacar elementos clave */
+  --accent-hover: #0ea5e9;
+  --border-color: #374151;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-readable);
+}
+
+.bg-dark-custom {
+  background-color: var(--bg-main);
+}
+
+/* Sidebar estática */
+.sidebar {
+  height: 100vh;
+  position: sticky;
+  top: 0;
+  background-color: var(--bg-sidebar);
+  border-right: 1px solid var(--border-color);
+  z-index: 1000;
+}
+
+/* Contenedor de la foto de perfil */
+.profile-img {
+  width: 110px;
+  height: 110px;
+  object-fit: cover;
+  border-width: 2px !important;
+  border-color: var(--border-color) !important;
+}
+
+/* Enlaces del Footer de la Sidebar (Legibilidad mejorada) */
+.text-light-muted {
+  color: var(--text-readable) !important;
+  transition: color 0.2s ease;
+}
+
+.text-light-muted:hover {
+  color: var(--accent) !important;
+}
+
+/* Botones de la Sidebar */
+.sidebar .nav-pills .nav-link {
+  color: var(--text-readable);
+  border-radius: 6px;
+  padding: 11px 16px;
+  font-weight: 500;
+  transition: all 0.15s ease-in-out;
+  background: none;
+  border: none;
+}
+
+.sidebar .nav-pills .nav-link:hover {
+  color: var(--text-white);
+  background-color: rgba(55, 65, 81, 0.5);
+}
+
+.sidebar .nav-pills .nav-link.active {
+  color: var(--bg-sidebar);
+  background-color: var(--accent);
+  font-weight: 600;
+}
+
+/* Área de contenido principal */
+.content-area {
+  height: 100vh;
+  box-sizing: border-box;
+}
+
+.text-light-muted {
+  color: var(--text-readable);
+}
+
+.text-accent {
+  color: var(--accent);
+}
+
+/* Elementos de contenido */
+.bg-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color) !important;
+}
+
+/* Imagen de la tarjeta del proyecto */
+.project-card-img {
+  height: 240px;
+  object-fit: cover;
+  border-bottom: 1px solid var(--border-color);
+}
+
+/* Badges/Etiquetas de tecnologías */
+.bg-tag {
+  background-color: var(--bg-tag);
+  border: 1px solid var(--border-color);
+  padding: 6px 12px;
+  font-weight: 500;
+}
+
+/* Listas personalizadas */
+.custom-list li {
+  position: relative;
+  padding-left: 20px;
+  margin-bottom: 12px;
+}
+
+.custom-list li::before {
+  content: "•";
+  position: absolute;
+  left: 5px;
+  color: var(--accent);
+  font-weight: bold;
+}
+
+/* Botones principales */
+.btn-accent {
+  color: var(--bg-sidebar);
+  background-color: var(--accent);
+  border: 1px solid var(--accent);
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.btn-accent:hover {
+  color: var(--bg-sidebar);
+  background-color: var(--accent-hover);
+  border-color: var(--accent-hover);
+}
